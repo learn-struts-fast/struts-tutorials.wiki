@@ -26,4 +26,5 @@ If there are problems throughout the course with connectivity or my audio goes o
 Cameron
 289 314 5715
 
+[![Struts Eclipse Tomcat](http://img.youtube.com/vi/ZxkkFpT3AxE/0.jpg)](http://www.youtube.com/watch?v=ZxkkFpT3AxE "Struts 2.5 with Eclipse and Tomcat")
 
