@@ -1,4 +1,4 @@
-## # Welcome to the Struts course!
+## Welcome to the Struts course!
 
 First things first. Make sure you can log into your virtual machine.
 
