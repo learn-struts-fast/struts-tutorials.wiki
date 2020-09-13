@@ -23,7 +23,7 @@ Password: wasadmin
 ## My Phone Number
 If there are problems throughout the course with connectivity or my audio goes off or something like that, please text me:
 
-Cameron McKenzie
+Cameron
 289 314 5715
 
 
