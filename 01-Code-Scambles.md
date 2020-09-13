@@ -24,7 +24,3 @@ first scramble https://raw.githubusercontent.com/jheguevara/java101/master/share
 
 second scramble https://github.com/jheguevara/java101/blob/master/shared_stuff/03%20second%20scramble.txt
 
-Create the Interface
-When the Java application is running, create a new interface named GamePlay with a single method named play. The play method takes a String representing the user's choice in the game, and it returns a String, namely the strings "win", "lose" or "tie".
-
-Update the Java application to use an implementation of this interface, rather than evaluating the result of the game within the code.
