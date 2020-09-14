@@ -9,7 +9,7 @@ Comment out these lines in the JspCalendar
 
 Add this to the the date.jsp file. The code goes below the </head> and </body> tags.
 
-``
+
 `</head>
 
 <%
