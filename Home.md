@@ -1,3 +1,22 @@
+
+## It's Lab Time for Day 1!
+
+All the lecture and demo is done for the day. Now it's time for you to concentrate on the two labs in the book:
+
+1. Review of Servlets and JSPs on Page 20 of the Lab Guide
+2. MVC and Struts on Page 27 of the Lab Guide
+
+We will recap and review when we kick off class tomorrow morning at 9:30
+
+## Required Viewing
+
+Before class tomorrow I would like you to take a look at the following tutorial:
+
+https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Apache-Struts-25-example-with-no-Struts-config-xml-file
+
+I would like to do that example with out some time tomorrow. The video goes over all the steps, although I do go quickly, so feel free to pause the video to absorb what is being coded.
+
+
 ## Welcome to the Struts course!
 
 Class officially starts at 9:30
