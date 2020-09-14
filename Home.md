@@ -12,12 +12,12 @@ Add this to the the date.jsp file. The code goes below the </head> and </body> t
 
 </head>
 
-<%
+`<%`
 
-trivera.jee.web.jsp.tutorial.JspCalendar clock = new trivera.jee.web.jsp.tutorial.JspCalendar();
-request.setAttribute("clock", clock);
+`trivera.jee.web.jsp.tutorial.JspCalendar clock = new trivera.jee.web.jsp.tutorial.JspCalendar();`
+`request.setAttribute("clock", clock);`
 
-%>
+`%>`
 
 <body>
 
