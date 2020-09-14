@@ -1,5 +1,7 @@
 ## Welcome to the Struts course!
 
+Class officially starts at 9:30
+
 Go to this page in your own browser. I'll be uploading examples and providing notes and guidance through this GitHub wiki:
 
 https://github.com/learn-struts-fast/struts-tutorials/wiki/
