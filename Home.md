@@ -7,7 +7,7 @@ Comment out these lines in the JspCalendar
 
 //@Named("clock")
 
-Add this to the the date.jsp file. The code goes below the `</head>` and `</body>` tags.
+Add this to the the date.jsp file. The code goes below the `</head>` and `<body>` tags.
 
 
 `<%`
