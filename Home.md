@@ -7,10 +7,8 @@ Comment out these lines in the JspCalendar
 
 //@Named("clock")
 
-Add this to the the date.jsp file. The code goes below the </head> and </body> tags.
+Add this to the the date.jsp file. The code goes below the `</head>` and `</body>` tags.
 
-
-`</head>
 
 <%
 
@@ -18,7 +16,7 @@ trivera.jee.web.jsp.tutorial.JspCalendar clock = new trivera.jee.web.jsp.tutoria
 request.setAttribute("clock", clock);
 
 %>
-<body>`
+
 
 Then re-run the app and it should work.
 
