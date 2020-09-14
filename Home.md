@@ -1,4 +1,29 @@
 
+## Tutorial fix
+
+Comment out these lines in the JspCalendar
+
+//import javax.inject.Named;
+
+//@Named("clock")
+
+Add this to the the date.jsp file. The code goes below the </head> and </body> tags.
+
+
+</head>
+
+<%
+
+trivera.jee.web.jsp.tutorial.JspCalendar clock = new trivera.jee.web.jsp.tutorial.JspCalendar();
+request.setAttribute("clock", clock);
+
+%>
+
+<body>
+
+Then re-run the app and it should work.
+
+
 ## It's Lab Time for Day 1!
 
 All the lecture and demo is done for the day. Now it's time for you to concentrate on the two labs in the book:
