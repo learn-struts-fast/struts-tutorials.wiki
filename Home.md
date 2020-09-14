@@ -1,5 +1,9 @@
 ## Welcome to the Struts course!
 
+Go to this page in your own browser. I'll be uploading examples and providing notes and guidance through this GitHub wiki:
+
+https://github.com/learn-struts-fast/struts-tutorials/wiki/
+
 First things first. Make sure you can log into your virtual machine.
 
 Here is what the computer setup looks like for those logging into the virtual machines through the web:
