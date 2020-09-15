@@ -19,7 +19,7 @@ Note that for this exercise the following components are required:
 * The [Action class](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/java/com/mcnz/struts/HelloAction.java) to process the request
 * The [results.jsp](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/webapp/results.jsp) to act as the view
 
-struts-app
+`struts-app`
 |
 | pom.xml
 |
@@ -32,7 +32,7 @@ struts-app
 
 \ - src \ - main \ - **java **\ - com \ - mcnz \ - struts
                                              + HelloAction.java
-
+`
 
                
 
