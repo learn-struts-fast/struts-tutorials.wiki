@@ -1,3 +1,19 @@
+## It's lab time!
+
+We are towards the self-study end of day two. 
+
+There are two labs for you to tackle 
+
+* The Simple Struts App (Lab 3)
+* The model and view Struts App (Lab 4)
+
+Let me know if you have any questions. I'm monitoring the chat window and I've configured a speaker so I should be able to hear any questions that come through your microphone if you're not muted. You can always text me too, especially if you decide to tackle the labs in the evening:
+
+289 314 5715
+mail@mcnz.com
+
+Have fun! See you at 9:30am tomorrow!
+
 ## Welcome to Day II!!!
 
 Welcome back to day two. We'll kick things off at 9:30, as always.
