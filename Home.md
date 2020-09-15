@@ -1,3 +1,65 @@
+## Welcome to Day II!!!
+
+Welcome back to day two. We'll kick things off at 9:30, as always.
+
+### Today's Agenda
+
+I'd like to hit the ground running today. I'd like to start off by creating a new Struts application with **Maven **and **Annotations**.
+
+Please watch this video, because this is exactly what we're going to do. The video is fast. We will take our time creating the app together. But watch the video to see where we are going:
+
+## Struts Hello World with Annotations Tutorial
+[![Struts Hello World Annotations](http://img.youtube.com/vi/ZNJOnBM4GNw/0.jpg)](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Apache-Struts-25-example-with-no-Struts-config-xml-file "Struts Hello World App with Annotations")
+
+Note that for this exercise the following components are required:
+
+* The [Maven POM](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/pom.xml) - This is all configuration
+* The [web.xml](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/webapp/WEB-INF/web.xml) file to configure struts
+* The [index.jsp](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/webapp/index.jsp) to get input
+* The [Action class](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/java/com/mcnz/struts/HelloAction.java) to process the request
+* The [results.jsp](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/webapp/results.jsp) to act as the view
+
+struts-app
+|
+| pom.xml
+|
+\ - src \ - main \ - **webapp **
+                   + index.jsp
+                   + results.jsp
+                   
+\ - src \ - main \ - **webapp **\ - WEB-INF
+                              + web.xml
+
+\ - src \ - main \ - **java **\ - com \ - mcnz \ - struts
+                                             + HelloAction.java
+
+
+               
+
+
+
+
+From there, our day will look something like this:
+
+* Struts 2 Architecture
+* Struts 2 Components Overview
+* Creating an application
+* Configuring the web.xml
+* Implementing Actions
+* Basic view components
+* Custom tags and struts tags
+
+The day will end with the following labs:
+
+* The Simple Struts App
+* The model and view Struts App
+
+
+
+
+
+
+
 
 ## Tutorial fix
 
