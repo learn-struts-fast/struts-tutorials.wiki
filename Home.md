@@ -24,15 +24,15 @@ struts-app
 |
 | pom.xml
 |
-\ - src \ - main \ - **webapp **
-                   + index.jsp
-                   + results.jsp
+\ - src \ - main \ - webapp 
+                       + index.jsp
+                       + results.jsp
                    
-\ - src \ - main \ - **webapp **\ - WEB-INF
-                              + web.xml
+\ - src \ - main \ - webapp \ - WEB-INF
+                                  + web.xml
 
-\ - src \ - main \ - **java **\ - com \ - mcnz \ - struts
-                                             + HelloAction.java
+\ - src \ - main \ - java \ - com \ - mcnz \ - struts
+                                                 + HelloAction.java
 ```
 
                
