@@ -11,8 +11,6 @@ Please watch this video, because this is exactly what we're going to do. The vid
 ## Struts Hello World with Annotations Tutorial
 [![Struts Hello World Annotations](http://img.youtube.com/vi/ZNJOnBM4GNw/0.jpg)](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Apache-Struts-25-example-with-no-Struts-config-xml-file "Struts Hello World App with Annotations")
 
-## Ongoing Agenda
-
 Note that for this exercise the following components are required:
 
 * The [Maven POM](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/pom.xml) - This is all configuration
@@ -20,6 +18,7 @@ Note that for this exercise the following components are required:
 * The [index.jsp](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/webapp/index.jsp) to get input
 * The [Action class](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/java/com/mcnz/struts/HelloAction.java) to process the request
 * The [results.jsp](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-example/src/main/webapp/results.jsp) to act as the view
+
 
 ```
 struts-app
@@ -40,7 +39,7 @@ struts-app
                
 
 
-
+## Ongoing Agenda
 
 From there, our day will look something like this:
 
