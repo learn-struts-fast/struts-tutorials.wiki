@@ -2,9 +2,9 @@
 
 It's now lab time. Three labs are on the docket:
 
-Lab 4: Passing the model to the view
-Lab 5: Select fields
-Lab 6: Selecting CDs
+* Lab 4: Passing the model to the view
+* Lab 5: Select fields
+* Lab 6: Selecting CDs
 
 If you are really courageous, tackle Lab 7 as well. We cover i18n in more detail tomorrow, but with knowledge of custom tags you can complete it.
 
