@@ -1,3 +1,24 @@
+## Welcome to day 3!
+
+Today is all about view components. And I'd like to really push you this morning.
+
+Take a look at this page:
+
+https://github.com/cameronmcnz/struts-tutorials/blob/master/roshambo/src/main/webapp/rps.jsp
+
+How confusing is it? Can you make sense of it? Do you see how it can act as the view of a rock-paper-scissors game?
+
+Let's try and implement the logic to support it.
+
+Here's a start to the Action class I'd like to create today. Look at the validator and the @Results annotations. Can you make sense of it?
+
+https://github.com/cameronmcnz/struts-tutorials/blob/master/roshambo/src/main/java/com/mcnz/struts/RpsAction.java
+
+## Labs and lectures
+
+Let's start off with this. Then we'll take up some of the finer points of Lab 3 and do some discussion and lectures on creating view components
+
+
 ## It's lab time!
 
 We are towards the self-study end of day two. 
