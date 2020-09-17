@@ -21,13 +21,14 @@ In the RpsAction.properties add the line:
 
 Then, in the rps.jsp page put a variety of tags to invoke each action:
 
+```
 <s:textfield key="action.greeting" />
 <s:text name="action.greeting" /><br/>
 
 <s:text name="package.greeting" /><br/>
 <s:text name="global.greeting" /><br/><br/>
-
-## Change the language
+```
+**Change the language**
 
 You can change the language to French with the following link. Add this code to the bottom of the page:
 ```
