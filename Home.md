@@ -29,12 +29,12 @@ Then, in the rps.jsp page put a variety of tags to invoke each action:
 
 ## Change the language
 
-You can change the language to French with the following link:
+You can change the language to French with the following link. Add this code to the bottom of the page:
 ```
 <s:url action="display"  var="displayFrenchPageLink">
   <s:param name="request_locale">fr</s:param>
 </s:url>
-
+```
 
 
 
