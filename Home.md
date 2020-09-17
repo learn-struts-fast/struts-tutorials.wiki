@@ -12,8 +12,8 @@ Today's main topic is i18n. I'd like you to add the following files to the resou
 
 In the com.mcnz.struts package, **under the resources folder**,  add the following two files:
 
-[package.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/com/mcnz/struts/package.properties)
-RpsAction.properties
+* [package.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/com/mcnz/struts/package.properties)
+* RpsAction.properties
 
 In the RpsAction.properties add the line:
 
