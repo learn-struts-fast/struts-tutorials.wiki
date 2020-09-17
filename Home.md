@@ -5,7 +5,7 @@ Let's start today with a little review quiz. The link is at the side.
 
 ## i18n and ApplicationResources demo
 
-Today's main topic is i18n. I'd like you to add the following files to the resources folder of the Roshambo app:
+Today's main topic is i18n. I'd like you to add the following files to the root of the **resources **folder of the Roshambo app:
 
 * [ApplicationResources.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/ApplicationResources.properties)
 * [ApplicationResources_fr.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/ApplicationResources_fr.properties)
