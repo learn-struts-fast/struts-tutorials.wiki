@@ -14,7 +14,25 @@ Here's what we're up to today:
 
 ## i18n and ApplicationResources demo
 
-Today's main topic is i18n. I'd like you to add the following files to the root of the **resources** folder of the Roshambo app:
+Today's main topic is i18n. 
+
+To take an annotation based approach to Struts, these two init params must be added to the web.xml file. 
+
+[Example web.xml with i18n and devMode params](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/webapp/WEB-INF/web.xml)
+
+```
+<init-param>
+   <param-name>struts.custom.i18n.resources</param-name>
+   <param-value>ApplicationResources</param-value>
+</init-param>  
+        
+<init-param>
+   <param-name>struts.devMode</param-name>
+   <param-value>true</param-value>
+</init-param>
+```
+
+I'd like you to add the following files to the root of the **resources** folder of the Roshambo app:
 
 * [ApplicationResources.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/ApplicationResources.properties)
 * [ApplicationResources_fr.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/ApplicationResources_fr.properties)
