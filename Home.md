@@ -3,6 +3,15 @@
 Let's start today with a little review quiz. The link is at the side.
 * [Thursday Struts Quiz](https://github.com/learn-struts-fast/struts-tutorials/wiki/Thursday's-Quiz!)
 
+## Today Agenda
+
+Here's what we're up to today:
+
+* Quiz
+* i18n demo
+* resource bundle lectures
+* **THE CD APPLICATION LAB!!!**
+
 ## i18n and ApplicationResources demo
 
 Today's main topic is i18n. I'd like you to add the following files to the root of the **resources** folder of the Roshambo app:
