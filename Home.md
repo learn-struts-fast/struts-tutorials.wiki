@@ -46,7 +46,11 @@ You can change the language to French with the following link. Add this code to 
 </s:url>
 ```
 
+## Error Pages
 
+Would it be too much to ask to add this error page to our application?
+
+* [error.jsp](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/webapp/error.jsp)
 
 
 ## It's lab time!
