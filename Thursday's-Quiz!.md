@@ -35,10 +35,10 @@ method="execute">
 
 What two ways would you invoke this action from a struts app? (Thank Manvir for this one)
 
-* <form action="hello.action">
-* <form action="hello">
-* <s:form action="hello">
-* <s:form action="hello.action>
+* `<form action="hello.action">`
+* `<form action="hello">`
+* `<s:form action="hello">`
+* `<s:form action="hello.action>`
 
 
 5. Which two of the following is not a standard result string?
