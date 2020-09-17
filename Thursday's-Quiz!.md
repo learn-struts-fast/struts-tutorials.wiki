@@ -54,10 +54,8 @@ What two ways would you invoke this action from a struts app? (Thank Manvir for 
 
 6. The TestAction class has a property named foo. What is the correct way to display the property foo on a JSP page?
 
-* <s:text name="action.foo" />
-* <s:text name="TestAction.foo" />
-* <s:text name="test.action.foo" />
-* <s:text name="page.foo" />
+* <s:text name="foo" />
+
 
 
 7. Which one of the following scopes is shared by all users, JSP and web artifacts?
