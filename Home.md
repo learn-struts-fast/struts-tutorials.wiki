@@ -1,6 +1,6 @@
 ## Welcome to Day IV!!!
 
-Let's start today with a little review quiz. The link is at the side.
+Let's start today with a little review quiz.
 * [Thursday Struts Quiz](https://github.com/learn-struts-fast/struts-tutorials/wiki/Thursday's-Quiz!)
 
 ## Today Agenda
