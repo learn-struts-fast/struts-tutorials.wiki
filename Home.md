@@ -2,7 +2,9 @@
 
 Let's start today with a little review quiz.
 * [Thursday Struts Quiz](https://github.com/learn-struts-fast/struts-tutorials/wiki/Thursday's-Quiz!)
+
 Take 15 minutes to go through the quiz. That's like 70 seconds a question. So no thinking!
+
 We will take up the quiz at about 9:45? 9:50?
 
 ## Today Agenda
