@@ -1,3 +1,44 @@
+## Welcome to Day IV!!!
+
+Let's start today with a little review quiz. The link is at the side.
+* [Thursday Struts Quiz](https://github.com/learn-struts-fast/struts-tutorials/wiki/Thursday's-Quiz!)
+
+## i18n and ApplicationResources demo
+
+Today's main topic is i18n. I'd like you to add the following files to the resources folder of the Roshambo app:
+
+* [ApplicationResources.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/ApplicationResources.properties)
+* [ApplicationResources_fr.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/ApplicationResources_fr.properties)
+
+In the com.mcnz.struts package, **under the resources folder**,  add the following two files:
+
+[package.properties](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/main/resources/com/mcnz/struts/package.properties)
+RpsAction.properties
+
+In the RpsAction.properties add the line:
+
+`action.greeting=Thank you for coming to the Rock Paper Scissors Page.`
+
+Then, in the rps.jsp page put a variety of tags to invoke each action:
+
+<s:textfield key="action.greeting" />
+<s:text name="action.greeting" /><br/>
+
+<s:text name="package.greeting" /><br/>
+<s:text name="global.greeting" /><br/><br/>
+
+## Change the language
+
+You can change the language to French with the following link:
+```
+<s:url action="display"  var="displayFrenchPageLink">
+  <s:param name="request_locale">fr</s:param>
+</s:url>
+
+
+
+
+
 ## It's lab time!
 
 It's now lab time. Three labs are on the docket:
