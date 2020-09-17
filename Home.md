@@ -1,3 +1,7 @@
+Add this to the top of your RpsAction:
+
+`@ExceptionMapping(exception="java.lang.NullPointerException", result = "error")`
+
 ## Welcome to Day IV!!!
 
 Let's start today with a little review quiz.
