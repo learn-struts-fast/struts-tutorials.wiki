@@ -1,3 +1,12 @@
+## Evaluation Link
+
+https://www.webagesolutions.com/eval
+
+Class code: 400897-2266
+
+Please take a moment to fill out the evaluation.
+
+
 ## It's Friday!!!
 
 Let's prime the pump with a 5-question [quiz.](https://github.com/learn-struts-fast/struts-tutorials/wiki/Friday-Quiz)
