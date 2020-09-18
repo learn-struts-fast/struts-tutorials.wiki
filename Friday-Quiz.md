@@ -1,4 +1,14 @@
 
+1. To customize how Struts tags render HTML, which two template technologies come standard with Struts?
+
+* Thymeleaf
+* Velocity
+* Groovy
+* FreeMarker
+
+
+2. Which of the following is correct way to declare an i18n resource bundle?
+
 * ApplicationResources_en_US_TX
 * ApplicationResources_TX_US_en
 * ApplicationResources_US_TX_en
