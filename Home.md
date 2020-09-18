@@ -13,6 +13,14 @@ Today is all about advanced topic and wrapping up with the labs. On the agenda f
 * JavaEE Patterns
 * Struts Patterns
 
+For the unit testing section, take a look at this test:
+
+[Simple Struts Unit Test](https://github.com/learn-struts-fast/struts-tutorials/blob/master/struts-form-handling/src/test/java/com/mcnz/struts/test/RegisterActionTest.java)
+
+For the file upload, I'd like to take a look at this tutorial on TSS:
+
+[How to upload files in Struts](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Struts-2-File-Upload-Example-Tutorial)
+
 After all that, we've got a couple of labs:
 * Tiles
 * File Uploads
