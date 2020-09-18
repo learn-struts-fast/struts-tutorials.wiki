@@ -1,5 +1,5 @@
 ## It's Friday!!!
-
+``
 Today is all about advanced topic and wrapping up with the labs. On the agenda for discussion is:
 
 * Annotations and zero-configuration
@@ -16,6 +16,59 @@ After all that, we've got a couple of labs:
 * File Uploads
 
 And that wraps things up!
+
+# A Friday Morning Quiz
+
+To customize how Struts tags render HTML, which two template technologies come standard with Struts?
+
+* Thymeleaf
+* Velocity
+* Groovy
+* FreeMarker
+
+
+Which of the following is correct way to declare an i18n resource bundle?
+
+* ApplicationResources_en_US_TX
+* ApplicationResources_TX_US_en
+* ApplicationResources_US_TX_en
+* ApplicationResources_TX_en_US
+
+
+What is the preferred approach for including Ajax calls in your code?
+
+* jQuery template
+* Ajax template
+* Ajax plugin
+* jQuery plugin
+
+
+For the following tag to display the discount code,
+
+``<s: property value="discountCode"/>``
+
+the action class must have:
+
+* A public property named discountCode
+* A public getter named getDiscountCode()
+* A public setter named setDiscountCode()
+* A property named discountCode and corresponding setters and getters
+
+
+The Struts framework for helping to create page layouts is known as:
+
+* Faces
+* Tiles
+* MVC
+* Portal
+
+
+
+
+
+
+
+
 ## Welcome to the Struts course!
 
 Class officially starts at 9:30
