@@ -1,3 +1,9 @@
+## Course files
+
+All the course lab files, plus my struts examples, are up on GitHub. The lab files are in the resources folder.
+
+[Struts Tutorials and Lab Resources Files](https://github.com/cameronmcnz/struts-tutorials)
+
 ## Evaluation Link
 
 https://www.webagesolutions.com/eval
