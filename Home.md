@@ -1,5 +1,5 @@
 ## It's Friday!!!
-``
+
 Today is all about advanced topic and wrapping up with the labs. On the agenda for discussion is:
 
 * Annotations and zero-configuration
@@ -19,7 +19,7 @@ And that wraps things up!
 
 # A Friday Morning Quiz
 
-To customize how Struts tags render HTML, which two template technologies come standard with Struts?
+1. To customize how Struts tags render HTML, which two template technologies come standard with Struts?
 
 * Thymeleaf
 * Velocity
@@ -27,7 +27,7 @@ To customize how Struts tags render HTML, which two template technologies come s
 * FreeMarker
 
 
-Which of the following is correct way to declare an i18n resource bundle?
+2. Which of the following is correct way to declare an i18n resource bundle?
 
 * ApplicationResources_en_US_TX
 * ApplicationResources_TX_US_en
@@ -35,7 +35,7 @@ Which of the following is correct way to declare an i18n resource bundle?
 * ApplicationResources_TX_en_US
 
 
-What is the preferred approach for including Ajax calls in your code?
+3. What is the preferred approach for including Ajax calls in your code?
 
 * jQuery template
 * Ajax template
@@ -43,7 +43,7 @@ What is the preferred approach for including Ajax calls in your code?
 * jQuery plugin
 
 
-For the following tag to display the discount code,
+4. For the following tag to display the discount code,
 
 ``<s: property value="discountCode"/>``
 
@@ -55,7 +55,7 @@ the action class must have:
 * A property named discountCode and corresponding setters and getters
 
 
-The Struts framework for helping to create page layouts is known as:
+5. The Struts framework for helping to create page layouts is known as:
 
 * Faces
 * Tiles
