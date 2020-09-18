@@ -1,4 +1,5 @@
 
+* ApplicationResources_en_US_TX
 * ApplicationResources_TX_US_en
 * ApplicationResources_US_TX_en
 * ApplicationResources_TX_en_US
