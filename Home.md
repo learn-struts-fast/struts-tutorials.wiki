@@ -1,5 +1,7 @@
 ## It's Friday!!!
 
+Let's prime the pump with a 5-question [quiz.](https://github.com/learn-struts-fast/struts-tutorials/wiki/Friday-Quiz)
+
 Today is all about advanced topic and wrapping up with the labs. On the agenda for discussion is:
 
 * Annotations and zero-configuration
