@@ -1,4 +1,21 @@
+## It's Friday!!!
 
+Today is all about advanced topic and wrapping up with the labs. On the agenda for discussion is:
+
+* Annotations and zero-configuration
+* Unit testing in Struts
+* The value stack
+* Uploading files
+* Tiles
+* Business Patterns
+* JavaEE Patterns
+* Struts Patterns
+
+After all that, we've got a couple of labs:
+* Tiles
+* File Uploads
+
+And that wraps things up!
 ## Welcome to the Struts course!
 
 Class officially starts at 9:30
